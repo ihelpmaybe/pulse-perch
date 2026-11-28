@@ -1,0 +1,47 @@
+{
+  "name": "pulse-trezor-desk",
+  "private": true,
+  "version": "0.1.7",
+  "type": "module",
+  "description": "Pulse Perch — PulseChain MetaMask replacement (Trezor transport today)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "setup": "npm install --ignore-scripts && node node_modules/esbuild/install.js",
+    "test": "vitest run",
+    "fuzz": "node scripts/fuzz-watch.mjs",
+    "smoke": "npm run typecheck && npm run build && vitest run && npm run fuzz",
+    "ext:icons": "node scripts/ext-make-icons.mjs",
+    "pwa:icons": "node scripts/pwa-icons.mjs",
+    "ext:pack": "node scripts/ext-make-icons.mjs && node scripts/ext-pack.mjs",
+    "desk:pack": "node scripts/desk-pack.mjs",
+    "connect:e2e": "node scripts/connect-e2e-harness.mjs",
+    "pack:sync": "node scripts/sync-pulse-core-pack.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@reown/walletkit": "^1.6.0",
+    "@trezor/connect-web": "^10.0.1",
+    "@valve-tech/gas-oracle": "^0.24.1",
+    "@walletconnect/core": "^2.26.0",
+    "@walletconnect/utils": "^2.26.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "viem": "^2.58.4"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react-swc": "^3.0.0",
+    "typescript": "~5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^5.1.2"
+  }
+}
