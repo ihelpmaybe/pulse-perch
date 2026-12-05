@@ -23,7 +23,7 @@ function shortAddr(addr: string) {
 
 export function CoreFooter() {
   const [copied, setCopied] = useState(false);
-  const [address, setAddress] = useState(FOOTER_DONATION.address);
+  const [address, setAddress] = useState<string>(FOOTER_DONATION.address);
 
   useEffect(() => {
     let cancelled = false;

@@ -3,7 +3,7 @@
 **PulseChain MetaMask replacement** for a real Trezor — bag, send, approve, Sites (WalletConnect).  
 Suite hosts the device; Perch is the Pulse UI.
 
-> **Vibe coded, device-tested.** Built fast with AI pair-programming, then smoked on Connect → Suite → Trezor (testnet Gate 1). Rough edges exist. **The Trezor screen is truth** — the browser can lie.
+> Device-tested on Connect → Suite → Trezor (testnet Gate 1). Rough edges exist. **The Trezor screen is truth** — the browser can lie.
 
 **Wholesome defaults:** no phone-home telemetry · no seed in the browser · keys stay on the Trezor · clear-sign before Suite · local prefs only. Details → [PRIVACY.md](./PRIVACY.md) · [SECURITY.md](./SECURITY.md).
 

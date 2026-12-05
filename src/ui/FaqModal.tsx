@@ -1,5 +1,5 @@
 /**
- * Desk FAQ — how to use Perch, honest limits, vibe-coded note.
+ * Desk FAQ — how to use Perch and honest limits.
  */
 import { useEffect, useRef } from "react";
 import { trapTabKey } from "../a11y/focusTrap";
@@ -12,8 +12,8 @@ export const FAQ_ITEMS: FaqItem[] = [
     a: "A PulseChain wallet face for a real Trezor. Suite talks to the device; Perch shows your bag, send, approve, swap, and Apps (WalletConnect) — without MetaMask.",
   },
   {
-    q: "Was this vibe coded?",
-    a: "Yes. Built fast with AI pair-programming, then smoke-tested on device/testnet. Expect rough edges. Read the Trezor screen — the browser can lie; the device cannot.",
+    q: "How do I trust what I see?",
+    a: "Read the Trezor screen — the browser can lie; the device cannot. Expect rough edges. This is community software, not official Trezor Pulse support.",
   },
   {
     q: "How do I start? (first time)",
@@ -157,7 +157,7 @@ export function FaqModal({ open, onClose }: Props) {
           </button>
         </div>
         <p className="muted fee faq-lede">
-          How to use Pulse Perch · honest limits · yes, this was vibe coded.
+          How to use Pulse Perch · honest limits · device screen is truth.
         </p>
         <div className="faq-list">
           {FAQ_ITEMS.map((item) => (

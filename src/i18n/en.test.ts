@@ -9,7 +9,7 @@ describe("en locale map", () => {
   });
 
   it("covers connect / send / stakes face labels", () => {
-    expect(t("startConnection")).toMatch(/Start connection/i);
+    expect(t("startConnection")).toMatch(/Connect Trezor Suite/i);
     expect(t("stopWaiting")).toMatch(/Stop waiting/i);
     expect(t("disconnect")).toMatch(/Disconnect/i);
     expect(t("signSend")).toMatch(/Sign/i);
