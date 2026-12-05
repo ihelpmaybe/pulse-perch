@@ -19,25 +19,28 @@ function src(rel: string) {
 
 describe("a11y contract smoke", () => {
   it("PulseTrezor keeps silent reader plumbing", () => {
-    const t = src("PulseTrezor.tsx");
-    expect(t).toMatch(/aria-live="polite"/);
-    expect(t).toMatch(/role="alert"/);
-    expect(t).toMatch(/trapTabKey/);
-    expect(t).toMatch(/settingsBtnRef/);
-    expect(t).toMatch(/TopStrip/);
+    const kernel = src("PulseTrezor.tsx");
+    const face = src("ui/PulseDeskShell.tsx");
+    const status = src("ui/deskStatus.tsx");
+    expect(face).toMatch(/aria-live="polite"/);
+    expect(face).toMatch(/role="alert"/);
+    expect(kernel).toMatch(/trapTabKey/);
+    expect(kernel).toMatch(/settingsBtnRef/);
+    expect(face).toMatch(/TopStrip/);
     const strip = src("ui/TopStrip.tsx");
     expect(strip).toMatch(/Copied address \$\{activeAddress\}/);
     expect(strip).toMatch(/addressHidden|Address hidden/);
     expect(src("i18n/en.ts")).toMatch(/addressHidden:\s*"Address hidden"/);
-    expect(t).toMatch(/privacyHide/);
-    expect(t).toMatch(/role="tabpanel"/);
-    expect(t).toMatch(/aria-controls="perch-panel-send"/);
-    expect(t).toMatch(/role="status"/);
+    expect(kernel).toMatch(/privacyHide/);
+    expect(face).toMatch(/role="tabpanel"/);
+    expect(face).toMatch(/aria-controls="perch-panel-send"/);
+    expect(status).toMatch(/role="status"/);
   });
 
   it("First-run lives in FAQ; Suite Allow stays on the face", () => {
-    const shell = src("PulseTrezor.tsx");
-    expect(shell).not.toMatch(/FirstRunStrip/);
+    const kernel = src("PulseTrezor.tsx");
+    const shell = src("ui/PulseDeskShell.tsx");
+    expect(kernel).not.toMatch(/FirstRunStrip/);
     expect(shell).toMatch(/FaqModal/);
     const faq = src("ui/FaqModal.tsx");
     expect(faq).toMatch(/How do I start/);
@@ -55,7 +58,7 @@ describe("a11y contract smoke", () => {
   });
 
   it("WcPanel names session / sign prompts", () => {
-    const t = src("wc/WcPanel.tsx");
+    const t = src("wc/WcPanelBody.tsx");
     expect(t).toMatch(/aria-label=\{`Drop session/);
     expect(t).toMatch(/Session request from/);
     expect(t).toMatch(/role="region"/);
