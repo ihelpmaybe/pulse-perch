@@ -1,6 +1,6 @@
 /* Pulse Perch — offline shell. Cache app shell + same-origin assets; never RPC/API.
  * Paths are scope-relative so GitHub Pages (/pulse-trezor/) and root both work. */
-const CACHE = "pulse-perch-shell-v5";
+const CACHE = "pulse-perch-shell-v6";
 
 function scopeBase() {
   try {
@@ -27,12 +27,8 @@ self.addEventListener("install", (event) => {
     abs("icons/icon-192.png"),
     abs("icons/icon-512.png"),
   ];
-  event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((c) => c.addAll(SHELL))
-      .then(() => self.skipWaiting()),
-  );
+  // Do not skipWaiting / clients.claim — user chooses when to take a new shell.
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
 });
 
 self.addEventListener("activate", (event) => {
@@ -41,8 +37,7 @@ self.addEventListener("activate", (event) => {
       .keys()
       .then((keys) =>
         Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))),
-      )
-      .then(() => self.clients.claim()),
+      ),
   );
 });
 

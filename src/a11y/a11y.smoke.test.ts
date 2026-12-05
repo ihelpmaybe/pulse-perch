@@ -62,7 +62,7 @@ describe("a11y contract smoke", () => {
   });
 
   it("sr-only stylesheet exists", () => {
-    expect(src("styles.css")).toMatch(/\.sr-only\s*\{/);
+    expect(src("styles/tokens-shell.css")).toMatch(/\.sr-only\s*\{/);
   });
 
   it("NVDA checklist is filed next to Gate docs", () => {
