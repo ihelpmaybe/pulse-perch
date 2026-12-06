@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "pulse-trezor",
-  "name": "Pulse Perch Everywhere",
+  "name": "Pulse Perch",
   "visit_slug": "perch",
   "public": true,
-  "repo": "https://github.com/ihelpmaybe/pulse-perch-everywhere",
+  "repo": "https://github.com/ihelpmaybe/pulse-perch",
   "faces": [
-    { "role": "hub", "url": "https://ihelpmaybe.github.io/pulse-perch-everywhere/" }
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/pulse-perch/" }
   ],
   "health_url": null,
   "dependabot": true,

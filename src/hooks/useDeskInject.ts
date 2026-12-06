@@ -186,7 +186,7 @@ export function useDeskInject(opts: {
               error: {
                 code: 4100,
                 message:
-                  "Pulse Perch Everywhere tab open but inject bridge not ready — connect Trezor",
+                  "Pulse Perch tab open but inject bridge not ready — connect Trezor",
               },
             },
             "*",

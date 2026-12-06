@@ -144,7 +144,7 @@ export async function ensureTrezorInit(): Promise<void> {
         // Prefer Suite Desktop WS; fall back to Suite Web popup only if desktop missing.
         coreMode: "auto",
         manifest: {
-          appName: "Pulse Perch Everywhere",
+          appName: "Pulse Perch",
           appUrl: origin,
           appIcon: connectAppIconUrl(origin),
           email: "pulse-perch@localhost",

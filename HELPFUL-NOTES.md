@@ -160,13 +160,13 @@ Copy/adapt into private repos; don’t bind Desk forever to vault paths.
 
 | Repo | Notes home |
 |------|------------|
-| [pulse-trezor](https://github.com/ihelpmaybe/pulse-perch-everywhere) | This file + Desk |
+| [pulse-trezor](https://github.com/ihelpmaybe/pulse-perch) | This file + Desk |
 | [Tip-wallet](https://github.com/ihelpmaybe/Tip-wallet) | Soft Android |
-| [pulse-trezor-platform](https://github.com/ihelpmaybe/pulse-perch-everywhere-platform) | Sync / MPC / AI / OS |
-| [pulse-trezor-firmware](https://github.com/ihelpmaybe/pulse-perch-everywhere-firmware) | GPL device |
-| [pulse-trezor-suite](https://github.com/ihelpmaybe/pulse-perch-everywhere-suite) | T-RSL study |
+| [pulse-trezor-platform](https://github.com/ihelpmaybe/pulse-perch-platform) | Sync / MPC / AI / OS |
+| [pulse-trezor-firmware](https://github.com/ihelpmaybe/pulse-perch-firmware) | GPL device |
+| [pulse-trezor-suite](https://github.com/ihelpmaybe/pulse-perch-suite) | T-RSL study |
 | [hexican-rescue](https://github.com/ihelpmaybe/hexican-rescue) | Bunker |
-| [pulse-trezor-guides](https://github.com/ihelpmaybe/pulse-perch-everywhere-guides) | End-user docs |
+| [pulse-trezor-guides](https://github.com/ihelpmaybe/pulse-perch-guides) | End-user docs |
 
 ---
 

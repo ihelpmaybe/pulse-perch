@@ -4,4 +4,4 @@ Allow: /
 Disallow: /ops
 Disallow: /admin
 
-Sitemap: https://ihelpmaybe.github.io/pulse-perch-everywhere/sitemap.xml
+Sitemap: https://ihelpmaybe.github.io/pulse-perch/sitemap.xml

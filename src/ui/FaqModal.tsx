@@ -8,7 +8,7 @@ export type FaqItem = { q: string; a: string };
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    q: "What is Pulse Perch Everywhere?",
+    q: "What is Pulse Perch?",
     a: "A PulseChain wallet face for a real Trezor. Suite talks to the device; Perch shows your bag, send, approve, swap, and Apps (WalletConnect) — without MetaMask.",
   },
   {
@@ -157,7 +157,7 @@ export function FaqModal({ open, onClose }: Props) {
           </button>
         </div>
         <p className="muted fee faq-lede">
-          How to use Pulse Perch Everywhere · honest limits · device screen is truth.
+          How to use Pulse Perch · honest limits · device screen is truth.
         </p>
         <div className="faq-list">
           {FAQ_ITEMS.map((item) => (
