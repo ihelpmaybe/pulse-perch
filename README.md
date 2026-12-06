@@ -38,7 +38,7 @@ Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: 
 | Showcase peek (no Connect) | https://ihelpmaybe.github.io/pulse-trezor/ |
 | Wallet | Releases zip → `Open-Pulse-Perch.cmd` · or `npm run dev` |
 | Builder try | [TRY.md](./TRY.md) |
-| Extension sideload | [TRY.md](./TRY.md) · `npm run ext:pack` → `dist-ext/` (**0.1.5**) |
+| Extension sideload | [TRY.md](./TRY.md) · `npm run ext:pack` → `dist-ext/` (**0.1.7**) |
 | Pen report | [tests/pen/REPORT-2026-11-23.md](./tests/pen/REPORT-2026-11-23.md) |
 | Threat watch | [docs/THREAT-WATCH-2026-11.md](./docs/THREAT-WATCH-2026-11.md) |
 
@@ -50,7 +50,7 @@ Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: 
 - Sites (WC) with Verify + kill-all sessions · clear-sign (Permit / 712 / dead-end HEX block)  
 - Chainlist / EIP-3085 add-chain (inject + WC) · Settings → Networks / Add EVM by ID  
 - Watch / SYNC pair · modular HEX stakes · PWA when the browser offers it · in-app FAQ  
-- Lab MV3 extension **0.1.5** (sideload; Chrome Web Store listing is not a goal)
+- Lab MV3 extension **0.1.7** (sideload; Chrome Web Store listing is not a goal)
 
 **Not claiming yet:** mainnet WC spend with real dust · official Suite Pulse · phone HWW app · PulseX/HEX signed swaps on 943.
 
@@ -88,7 +88,7 @@ Also exported: Connect helpers + `sendPlsWithTrezor` + `RpcOverride` from `src/i
 
 **Modular first** (see `.cursor/rules/modular-first.mdc`): new face → `src/ui/*Panel.tsx`, not more paste into `PulseTrezor.tsx`. Kernel wires state only.
 
-Extracts: `DevicePanel`, `TopStrip`, `DeskTools`, `BagPanel`, `ApprovePanel`, `SendPanel`, `SwapPanel`, `ActivityPanel`, `AppsPanel`, `SettingsModal`, `FaqModal`, `CoreFooter`, `deskStorage`, …
+Extracts: `DevicePanel`, `TopStrip`, `DeskTools`, `BagPanel`, `ApprovePanel`, `SendPanel`, `SwapPanel`, `ActivityPanel`, `WcPanel`, `SettingsModal`, `FaqModal`, `CoreFooter`, `deskStorage`, …
 
 ---
 
