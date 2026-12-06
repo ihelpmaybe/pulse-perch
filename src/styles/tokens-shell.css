@@ -62,7 +62,7 @@ body {
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 60rem;
+  max-width: min(96rem, 100%);
   min-height: 100dvh;
   margin: 0 auto;
   padding: 1.25rem 1.25rem 2rem;

@@ -25,7 +25,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "Do I need MetaMask?",
-    a: "No. That’s the point. Keep Suite open for Connect. For dApps, use Apps (WalletConnect) or the lab Chrome extension while the Perch tab stays open.",
+    a: "No. That’s the point. Keep Suite open for Connect. For dApps, use Apps (WalletConnect) or the lab Chrome extension while the Perch tab stays open. The inject may set isMetaMask for stubborn site gates — that is a compatibility flag, not MetaMask software. Prefer isPulsePerch when sites learn it.",
   },
   {
     q: "Is this official Trezor Pulse support?",

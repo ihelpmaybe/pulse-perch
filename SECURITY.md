@@ -24,6 +24,9 @@ Do **not** DM random “Perch support” accounts. We do not cold-DM seed recove
 3. **WalletConnect Verify** + kill-all sessions when something feels wrong.
 4. **First mainnet send** asks for an explicit ack.
 5. Extension **does not fake connected accounts** when the desk is cold.
+6. Inject may claim **`isMetaMask`** so older Pulse sites open their Connect UI — that is a **compatibility shim**, not MetaMask. Provider also sets **`isPulsePerch`**. Prefer WalletConnect when the dApp supports it.
+7. Lab extension injects on broad HTTPS hosts by design (sideload). Do not treat that as a store-listing security model.
+8. Desk CSP allows hub footer scripts (`ihelpmaybe.github.io`) plus Connect/WC/`https`/`wss` RPC. Report CSP breaks with the page URL.
 
 ## What we are not
 

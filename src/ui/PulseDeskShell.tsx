@@ -8,6 +8,7 @@ import { WcPanel } from "../wc/WcPanel";
 import { MigratePanel } from "./MigratePanel";
 import { FaqModal } from "./FaqModal";
 import { OtherSoftwareModal } from "./OtherSoftwareModal";
+import { handleTablistKey } from "../a11y/tablistKeys";
 import { CoreFooter } from "./CoreFooter";
 import { HubFooter } from "./HubFooter";
 import { SwapPanel } from "./SwapPanel";
@@ -324,7 +325,20 @@ export function PulseDeskShell(p: PulseDeskShellProps) {
         />
 
         <section className="card send">
-          <div className="action-tabs" role="tablist" aria-label="Actions">
+          <div
+            className="action-tabs"
+            role="tablist"
+            aria-label="Actions"
+            onKeyDown={(e) => {
+              const order: Array<"send" | "swap" | "approve" | "apps"> =
+                chainId === 369
+                  ? ["send", "swap", "approve", "apps"]
+                  : chainId === 943
+                    ? ["send", "approve", "apps"]
+                    : ["send", "apps"];
+              handleTablistKey(e, order, actionTab, setActionTab);
+            }}
+          >
             <button
               type="button"
               id="perch-tab-send"

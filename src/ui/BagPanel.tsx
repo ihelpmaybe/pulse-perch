@@ -20,6 +20,7 @@ import { toggleFavorite } from "../chain/favorites";
 import type { FullBag, ScanNft } from "../chain/portfolio";
 import { formatUsdHint, type PriceHint } from "../chain/prices";
 import type { PackToken } from "../chain/tokens";
+import { handleTablistKey } from "../a11y/tablistKeys";
 import { t } from "../i18n/en";
 import { ActivityPanel } from "./ActivityPanel";
 
@@ -150,7 +151,18 @@ export function BagPanel({
                 <h2 title={active ? "Balances for this account" : undefined}>
                   {active ? `Slot #${active.derivationIndex}` : t("balances")}
                 </h2>
-                <div className="action-tabs bag-tabs" role="tablist" aria-label="Bag">
+                <div
+                  className="action-tabs bag-tabs"
+                  role="tablist"
+                  aria-label="Bag"
+                  onKeyDown={(e) => {
+                    const order =
+                      hexModule && chainId === 369
+                        ? (["tokens", "nfts", "activity", "stakes"] as const)
+                        : (["tokens", "nfts", "activity"] as const);
+                    handleTablistKey(e, order, bagTab, setBagTab);
+                  }}
+                >
                   <button
                     type="button"
                     id="bag-tab-tokens"
@@ -565,13 +577,17 @@ export function BagPanel({
                 {!active ? null : (
                   <>
                     <div className="row nft-toolbar">
-                      <p className="muted nft-status">
-                        {nftBusy
-                          ? "Loading…"
-                          : nftErr
-                            ? nftErr
+                      {nftErr ? (
+                        <p className="err nft-status" role="alert">
+                          {nftErr}
+                        </p>
+                      ) : (
+                        <p className="muted nft-status">
+                          {nftBusy
+                            ? "Loading…"
                             : `${nfts.length}${nftsTruncated ? "+" : ""} on PulseScan`}
-                      </p>
+                        </p>
+                      )}
                       <button
                         type="button"
                         className="btn ghost gas-pill"

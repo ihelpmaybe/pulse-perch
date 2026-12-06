@@ -177,7 +177,9 @@ export function ActivityPanel({
         ) : null}
       </div>
       {!active ? null : actErr ? (
-        <p className="muted">{actErr}</p>
+        <p className="err" role="alert">
+          {actErr}
+        </p>
       ) : actBusy && !activity.length ? (
         <p className="muted">…</p>
       ) : !activity.length && !showPending ? (

@@ -4,6 +4,7 @@
  */
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import { trapTabKey } from "../a11y/focusTrap";
 import { ACCOUNT_NOTE_MAX } from "../chain/accountNotes";
 
 type Props = {
@@ -21,6 +22,7 @@ export function AccountNoteEditor({
 }: Props) {
   const [text, setText] = useState(initial);
   const areaRef = useRef<HTMLTextAreaElement | null>(null);
+  const panelRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     areaRef.current?.focus();
@@ -29,7 +31,14 @@ export function AccountNoteEditor({
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        e.preventDefault();
+        onClose();
+        return;
+      }
+      if (e.key === "Tab" && panelRef.current) {
+        trapTabKey(e, panelRef.current);
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -48,6 +57,7 @@ export function AccountNoteEditor({
         role="dialog"
         aria-modal="true"
         aria-label={`Note for ${accountLabel}`}
+        ref={panelRef}
       >
         <div className="acct-mark-head">
           <h3>Note · {accountLabel}</h3>
