@@ -4,11 +4,11 @@ You are helping **ihelpmaybe** and contributor **[@togosh](https://github.com/to
 
 ## Efficiency (read once)
 
-**[PRODUCT-LAW.md](./PRODUCT-LAW.md)** = **Pulse Perch Everywhere** = MetaMask replacement for Pulse (non-negotiable) · transport today = Trezor/Suite (swappable) · **[PRIORITY.md](./PRIORITY.md)** = Tip↔HWW Gate · **[PULSE-HIVE.md](./PULSE-HIVE.md)** = **all PulseChain** · **[CORE-APPS.md](./CORE-APPS.md)** · **[OPEN-SOURCE-INFRA.md](./OPEN-SOURCE-INFRA.md)** · **[BUILD-EFFICIENCY.md](./BUILD-EFFICIENCY.md)**
+**[PRODUCT-LAW.md](./PRODUCT-LAW.md)** = **Pulse Perch** = MetaMask replacement for Pulse (non-negotiable) · transport today = Trezor/Suite (swappable) · **[PRIORITY.md](./PRIORITY.md)** = Tip↔HWW Gate · **[PULSE-HIVE.md](./PULSE-HIVE.md)** = **all PulseChain** · **[CORE-APPS.md](./CORE-APPS.md)** · **[OPEN-SOURCE-INFRA.md](./OPEN-SOURCE-INFRA.md)** · **[BUILD-EFFICIENCY.md](./BUILD-EFFICIENCY.md)**
 
 ## Load order (minimum tokens)
 
-0. **[PRODUCT-LAW.md](./PRODUCT-LAW.md)** — **Pulse Perch Everywhere** success = bag/send/approve/Sites/sign **without MetaMask**. Product name ≠ transport (Trezor/Suite today, swappable). Do not redefine as custody-only.  
+0. **[PRODUCT-LAW.md](./PRODUCT-LAW.md)** — **Pulse Perch** success = bag/send/approve/Sites/sign **without MetaMask**. Product name ≠ transport (Trezor/Suite today, swappable). Do not redefine as custody-only.  
 1. **[PRIORITY.md](./PRIORITY.md)** — if you can own the lowest unchecked **#**, take it  
 2. Else / **any non-Trezor Pulse work** / **end-of-month spare tokens** / blocked → **[PULSE-HIVE.md](./PULSE-HIVE.md)** lowest free **H#** (or SPARE)  
 3. Open the **repo named in that row** → that repo’s `TODO.md`  
@@ -27,9 +27,9 @@ Do **not** reread END-TO-END / ROADMAP / ADOPTION unless planning.
 - SYNC watch-only; AI never holds keys.  
 - BONUS / P4 only after Gate 1–2. Parallel agents = **different # / H#**.  
 
-## Pulse Perch Everywhere — agent policy (hard rule)
+## Pulse Perch — agent policy (hard rule)
 
-When driving **Pulse Perch Everywhere** (this app’s wallet face):
+When driving **Pulse Perch** (this app’s wallet face):
 
 1. Read `window.__pulsePerchAi.getPrefs()` (or `may(cap)`) **before** any agent action.  
 2. Use **only** the bridge for agent money paths:

@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 
-/** GitHub Pages project site: BASE_PATH=/pulse-perch-everywhere/ npm run build */
+/** GitHub Pages project site: BASE_PATH=/pulse-perch/ npm run build */
 const base = process.env.BASE_PATH || "/";
 
 export default defineConfig({

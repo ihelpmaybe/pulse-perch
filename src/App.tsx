@@ -19,7 +19,7 @@ export function App() {
               : "Early preview · signs via Trezor Suite today · transport may change · not official Trezor Pulse support."
           }
         >
-          <h1>Pulse Perch Everywhere</h1>
+          <h1>Pulse Perch</h1>
           <p className="tag">
             {showcase
               ? "Showcase peek — bag UI for looking. Connect only on localhost / zip."

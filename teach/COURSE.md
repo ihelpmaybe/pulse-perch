@@ -1,4 +1,4 @@
-# Pulse Perch Everywhere — course
+# Pulse Perch — course
 
 Teach the real product: **desk + Trezor Suite + device**. Showcase Pages is peek-only (no Connect).
 

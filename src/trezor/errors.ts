@@ -47,7 +47,7 @@ export function humanTrezorError(raw: string): string {
     s.includes("method_permissionsnotgranted") ||
     s.includes("permissionsnotgranted")
   ) {
-    return "Suite did not Allow Pulse Perch Everywhere — open Suite, Allow this app, then retry.";
+    return "Suite did not Allow Pulse Perch — open Suite, Allow this app, then retry.";
   }
   if (s.includes("method_interrupted") || s.includes("method interrupted")) {
     return "Suite call interrupted — another prompt may be open. Finish or Stop waiting, then retry.";

@@ -1,4 +1,4 @@
-# Try Pulse Perch Everywhere (builders / testnet)
+# Try Pulse Perch (builders / testnet)
 
 **No Node?** use **[INSTALL.md](./INSTALL.md)** — Windows zip → `Open-Pulse-Perch.cmd` (localhost). GitHub Pages is showcase only (no Connect).
 
@@ -14,7 +14,7 @@ Lab defaults to **Pulse testnet (943)**. Use tiny test PLS only.
 ## 1. Run the desk (dev)
 
 ```bash
-git clone https://github.com/ihelpmaybe/pulse-perch-everywhere.git
+git clone https://github.com/ihelpmaybe/pulse-perch.git
 cd pulse-trezor
 npm run setup
 npm run dev

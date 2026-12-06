@@ -188,7 +188,7 @@ export class PulsePerchProvider {
         if (!a) {
           throw new ProviderRpcError(
             4100,
-            "Connect Trezor in Pulse Perch Everywhere with Suite up first",
+            "Connect Trezor in Pulse Perch with Suite up first",
           );
         }
         return [a];

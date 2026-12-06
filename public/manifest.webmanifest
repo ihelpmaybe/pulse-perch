@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "Pulse Perch Everywhere",
+  "name": "Pulse Perch",
   "short_name": "Perch",
   "description": "PulseChain MetaMask replacement — bag, send, approve, Sites, sign (Trezor transport).",
   "start_url": "./",

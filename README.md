@@ -1,4 +1,4 @@
-# Pulse Perch Everywhere
+# Pulse Perch
 
 **PulseChain MetaMask replacement** for a real Trezor — bag, send, approve, Sites (WalletConnect).  
 Suite hosts the device; Perch is the Pulse UI.
@@ -15,15 +15,15 @@ Suite hosts the device; Perch is the Pulse UI.
 
 **Pages = showcase only.** Do not Connect on github.io.
 
-1. Grab the Windows zip from [Releases](https://github.com/ihelpmaybe/pulse-perch-everywhere/releases) → unzip → **`Open-Pulse-Perch.cmd`** (opens localhost)
+1. Grab the Windows zip from [Releases](https://github.com/ihelpmaybe/pulse-perch/releases) → unzip → **`Open-Pulse-Perch.cmd`** (opens localhost)
 2. Unlock **Trezor Suite** → **Connect** in Perch → confirm the address on the device
 
-Peek (no wallet): https://ihelpmaybe.github.io/pulse-perch-everywhere/ · Details: [INSTALL.md](./INSTALL.md).
+Peek (no wallet): https://ihelpmaybe.github.io/pulse-perch/ · Details: [INSTALL.md](./INSTALL.md).
 
 ## Quick start (builders)
 
 ```bash
-git clone https://github.com/ihelpmaybe/pulse-perch-everywhere.git
+git clone https://github.com/ihelpmaybe/pulse-perch.git
 cd pulse-trezor
 cp .env.example .env.local   # optional: VITE_REOWN_PROJECT_ID for Sites
 npm run setup
@@ -34,8 +34,8 @@ Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: 
 
 | Artifact | Link |
 |----------|------|
-| Install | [INSTALL.md](./INSTALL.md) · [Releases](https://github.com/ihelpmaybe/pulse-perch-everywhere/releases) |
-| Showcase peek (no Connect) | https://ihelpmaybe.github.io/pulse-perch-everywhere/ |
+| Install | [INSTALL.md](./INSTALL.md) · [Releases](https://github.com/ihelpmaybe/pulse-perch/releases) |
+| Showcase peek (no Connect) | https://ihelpmaybe.github.io/pulse-perch/ |
 | Wallet | Releases zip → `Open-Pulse-Perch.cmd` · or `npm run dev` |
 | Builder try | [TRY.md](./TRY.md) |
 | Extension sideload | [TRY.md](./TRY.md) · `npm run ext:pack` → `dist-ext/` (**0.1.7**) |
@@ -65,7 +65,7 @@ Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: 
 | [docs/guides/](./docs/guides/) | End-user guides (folded in) |
 | [docs/sync/](./docs/sync/) | Sync / pack specs (folded in) |
 | [docs/SUITE-GAP-MAP.md](./docs/SUITE-GAP-MAP.md) | Suite gap study notes |
-| [pulse-trezor-firmware](https://github.com/ihelpmaybe/pulse-perch-everywhere-firmware) | GPL firmware research (separate) |
+| [pulse-trezor-firmware](https://github.com/ihelpmaybe/pulse-perch-firmware) | GPL firmware research (separate) |
 | [Tip-wallet](https://github.com/ihelpmaybe/Tip-wallet) | Soft Android (separate lane) |
 
 ---

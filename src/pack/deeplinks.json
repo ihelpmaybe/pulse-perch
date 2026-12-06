@@ -200,8 +200,8 @@
   "custodyOurs": [
     {
       "id": "pulse-perch",
-      "name": "Pulse Perch Everywhere",
-      "github": "https://github.com/ihelpmaybe/pulse-perch-everywhere",
+      "name": "Pulse Perch",
+      "github": "https://github.com/ihelpmaybe/pulse-perch",
       "role": "hww"
     },
     {

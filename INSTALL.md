@@ -1,4 +1,4 @@
-# Install Pulse Perch Everywhere (no coding)
+# Install Pulse Perch (no coding)
 
 **What you get:** a PulseChain wallet face for your **Trezor** — without MetaMask.  
 **What you still need:** [Trezor Suite](https://suite.trezor.io/) unlocked on this PC, and a real Trezor.
@@ -11,7 +11,7 @@ Privacy: [PRIVACY.md](./PRIVACY.md) · Security: [SECURITY.md](./SECURITY.md). N
 
 ## Option A — Windows zip (preferred)
 
-1. Download **`pulse-perch-*-web.zip`** from [Releases](https://github.com/ihelpmaybe/pulse-perch-everywhere/releases).
+1. Download **`pulse-perch-*-web.zip`** from [Releases](https://github.com/ihelpmaybe/pulse-perch/releases).
 2. Check the `.sha256` file if you want (recommended).
 3. Unzip → double-click **`Open-Pulse-Perch.cmd`** (no black window).
 4. Browser opens the desk. Unlock Suite → **Connect** → confirm on device.
@@ -28,7 +28,7 @@ See [TRY.md](./TRY.md): `npm run setup` · `npm run dev` → **http://127.0.0.1:
 
 ## Showcase peek (no wallet)
 
-https://ihelpmaybe.github.io/pulse-perch-everywhere/ — read-only look at the desk chrome. Connect is disabled there on purpose.
+https://ihelpmaybe.github.io/pulse-perch/ — read-only look at the desk chrome. Connect is disabled there on purpose.
 
 ---
 

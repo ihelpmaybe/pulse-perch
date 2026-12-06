@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Pulse Perch Everywhere",
+  "name": "Pulse Perch",
   "version": "0.1.7",
-  "description": "PulseChain wallet inject for Pulse Perch Everywhere — Trezor signs via desk / offscreen bridge → Suite. Lab / sideload.",
+  "description": "PulseChain wallet inject for Pulse Perch — Trezor signs via desk / offscreen bridge → Suite. Lab / sideload.",
   "icons": {
     "16": "icons/icon-16.png",
     "32": "icons/icon-32.png",
@@ -47,7 +47,7 @@
     }
   ],
   "action": {
-    "default_title": "Pulse Perch Everywhere",
+    "default_title": "Pulse Perch",
     "default_icon": {
       "16": "icons/icon-16.png",
       "32": "icons/icon-32.png",

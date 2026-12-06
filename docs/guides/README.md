@@ -1,4 +1,4 @@
-# Pulse Perch Everywhere guides
+# Pulse Perch guides
 
 Normie how-to pages that used to live in `pulse-trezor-guides`.
 

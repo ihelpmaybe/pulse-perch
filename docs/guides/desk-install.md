@@ -16,7 +16,7 @@ Perch is a web desk that talks to **Trezor Suite**. Same steps on **Windows, Lin
 ## Run from source (today’s path)
 
 ```bash
-git clone https://github.com/ihelpmaybe/pulse-perch-everywhere.git
+git clone https://github.com/ihelpmaybe/pulse-perch.git
 cd pulse-trezor
 cp .env.example .env.local   # optional — Sites / Reown
 npm run setup
@@ -43,7 +43,7 @@ Native Win / Lin / Mac installers are **not** shipped yet. PWA + `npm run dev` a
 
 ## Optional lab Chrome extension
 
-Sideload only — not Chrome Web Store yet. Zip + SHA256 on [desk Releases](https://github.com/ihelpmaybe/pulse-perch-everywhere/releases). Prefer **Sites** (WalletConnect) when the dapp supports it.
+Sideload only — not Chrome Web Store yet. Zip + SHA256 on [desk Releases](https://github.com/ihelpmaybe/pulse-perch/releases). Prefer **Sites** (WalletConnect) when the dapp supports it.
 
 ---
 

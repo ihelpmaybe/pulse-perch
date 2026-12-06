@@ -27,9 +27,9 @@ type CommunityItem = {
 
 const COMMUNITY: CommunityItem[] = [
   {
-    name: "Pulse Perch Everywhere",
+    name: "Pulse Perch",
     tag: "This desk · Trezor HWW",
-    href: "https://github.com/ihelpmaybe/pulse-perch-everywhere",
+    href: "https://github.com/ihelpmaybe/pulse-perch",
     mark: "PP",
     tone: "pulse",
     iconSrc: perchIcon,
