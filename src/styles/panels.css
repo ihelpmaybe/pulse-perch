@@ -613,7 +613,7 @@ button.path-full-copy:hover {
 .btn {
   appearance: none;
   border: none;
-  background: var(--lime-dim);
+  background: var(--pulse-solid, #9a167f);
   color: #f5f0ff;
   font-weight: 600;
   padding: 0.28rem 0.55rem;

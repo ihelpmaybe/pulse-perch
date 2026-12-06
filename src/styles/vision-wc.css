@@ -213,8 +213,8 @@ html[data-a11y-focus] :focus-visible {
 
 .action-tabs .tab.on {
   color: #f5f0ff;
-  background: var(--lime-dim);
-  border-color: var(--lime-dim);
+  background: var(--pulse-solid, #9a167f);
+  border-color: var(--pulse-solid, #9a167f);
 }
 
 .action-tabs .tab:disabled {
