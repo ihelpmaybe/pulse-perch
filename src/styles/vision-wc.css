@@ -21,6 +21,26 @@ html[data-a11y-motion] *::after {
   scroll-behavior: auto !important;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Default keyboard rings — Strong focus (Settings) still boosts to green/3px */
+.btn:focus-visible,
+.tab:focus-visible,
+.vision-tile:focus-visible,
+.gas-pill:focus-visible,
+.rpc-modal-close:focus-visible {
+  outline: 2px solid var(--pulse);
+  outline-offset: 2px;
+}
+
 html[data-a11y-focus] :focus-visible {
   outline: 3px solid var(--green) !important;
   outline-offset: 3px !important;

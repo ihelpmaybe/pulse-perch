@@ -4,6 +4,7 @@
  */
 import { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
+import { trapTabKey } from "../a11y/focusTrap";
 import {
   ACCOUNT_MARK_COLORS,
   ACCOUNT_MARK_SHAPES,
@@ -32,7 +33,14 @@ export function AccountMarkPicker({
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        e.preventDefault();
+        onClose();
+        return;
+      }
+      if (e.key === "Tab" && panelRef.current) {
+        trapTabKey(e, panelRef.current);
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);

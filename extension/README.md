@@ -48,5 +48,6 @@ Account / chain changes on the desk fan out: desk → `perch-bridge` → backgro
 ## Limits
 - Desk must be Connected for signs (Trezor via Suite) — offscreen only hosts the desk app, not a software keyring
 - **0.1.5:** offscreen · no fake `eth_accounts` from storage · sign/connect opens desk if offscreen miss · toolbar badge honesty
+- **0.1.7:** content inject **HTTPS only** (plus localhost desk bridge). Broad `https://*/*` host permission remains — lab sideload model, not store hardening.
 - Not Chrome Web Store listed yet — sideload / lab zip only
 - Prefer Sites (WalletConnect) when the dapp supports it

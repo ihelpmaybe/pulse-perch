@@ -30,7 +30,7 @@
       "run_at": "document_start"
     },
     {
-      "matches": ["https://*/*", "http://*/*"],
+      "matches": ["https://*/*"],
       "js": ["content.js"],
       "run_at": "document_start",
       "all_frames": false
@@ -39,7 +39,11 @@
   "web_accessible_resources": [
     {
       "resources": ["inpage.js"],
-      "matches": ["https://*/*", "http://*/*"]
+      "matches": [
+        "https://*/*",
+        "http://127.0.0.1/*",
+        "http://localhost/*"
+      ]
     }
   ],
   "action": {
