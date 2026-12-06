@@ -1,0 +1,93 @@
+[
+  {
+    "name": "live-phone-narrow",
+    "ask": [
+      360,
+      800
+    ],
+    "shot": [
+      360,
+      800
+    ],
+    "path": "C:\\Users\\punki\\Desktop\\windows-clone\\pulse-trezor\\teach\\_viewport\\live-phone-narrow.png",
+    "url": "https://ihelpmaybe.github.io/pulse-trezor/"
+  },
+  {
+    "name": "live-phone-tall",
+    "ask": [
+      390,
+      844
+    ],
+    "shot": [
+      390,
+      844
+    ],
+    "path": "C:\\Users\\punki\\Desktop\\windows-clone\\pulse-trezor\\teach\\_viewport\\live-phone-tall.png",
+    "url": "https://ihelpmaybe.github.io/pulse-trezor/"
+  },
+  {
+    "name": "live-phone-wide",
+    "ask": [
+      430,
+      932
+    ],
+    "shot": [
+      430,
+      932
+    ],
+    "path": "C:\\Users\\punki\\Desktop\\windows-clone\\pulse-trezor\\teach\\_viewport\\live-phone-wide.png",
+    "url": "https://ihelpmaybe.github.io/pulse-trezor/"
+  },
+  {
+    "name": "live-fold-cover",
+    "ask": [
+      280,
+      653
+    ],
+    "shot": [
+      280,
+      653
+    ],
+    "path": "C:\\Users\\punki\\Desktop\\windows-clone\\pulse-trezor\\teach\\_viewport\\live-fold-cover.png",
+    "url": "https://ihelpmaybe.github.io/pulse-trezor/"
+  },
+  {
+    "name": "live-fold-inner",
+    "ask": [
+      717,
+      512
+    ],
+    "shot": [
+      717,
+      512
+    ],
+    "path": "C:\\Users\\punki\\Desktop\\windows-clone\\pulse-trezor\\teach\\_viewport\\live-fold-inner.png",
+    "url": "https://ihelpmaybe.github.io/pulse-trezor/"
+  },
+  {
+    "name": "live-tablet",
+    "ask": [
+      768,
+      1024
+    ],
+    "shot": [
+      768,
+      1024
+    ],
+    "path": "C:\\Users\\punki\\Desktop\\windows-clone\\pulse-trezor\\teach\\_viewport\\live-tablet.png",
+    "url": "https://ihelpmaybe.github.io/pulse-trezor/"
+  },
+  {
+    "name": "live-tablet-land",
+    "ask": [
+      1024,
+      768
+    ],
+    "shot": [
+      1024,
+      768
+    ],
+    "path": "C:\\Users\\punki\\Desktop\\windows-clone\\pulse-trezor\\teach\\_viewport\\live-tablet-land.png",
+    "url": "https://ihelpmaybe.github.io/pulse-trezor/"
+  }
+]
