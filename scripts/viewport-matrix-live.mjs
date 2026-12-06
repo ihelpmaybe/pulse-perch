@@ -9,7 +9,7 @@ import { createRequire } from "node:module";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = join(root, "teach", "_viewport");
 const base =
-  process.env.PERCH_LIVE_URL || "https://ihelpmaybe.github.io/pulse-trezor/";
+  process.env.PERCH_LIVE_URL || "https://ihelpmaybe.github.io/pulse-perch-everywhere/";
 const slots = [
   ["live-phone-narrow", 360, 800],
   ["live-phone-tall", 390, 844],

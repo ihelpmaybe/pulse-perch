@@ -303,7 +303,7 @@ export function useDeskConnect(opts: {
       setBusy(false);
       setErr(
         suite === "ok"
-          ? "Suite is running but did not finish Allow. Check Suite, Allow Pulse Perch, then Load accounts again."
+          ? "Suite is running but did not finish Allow. Check Suite, Allow Pulse Perch Everywhere, then Load accounts again."
           : "Timed out loading accounts. Open Trezor Suite, then retry.",
       );
       void probeSuite().then(setSuite);
@@ -375,7 +375,7 @@ export function useDeskConnect(opts: {
       setBusy(false);
       setErr(
         suite === "ok"
-          ? "Suite is running but did not finish Allow. Check Suite (other screen / behind windows), unlock Trezor, Allow Pulse Perch, confirm address — then Connect again."
+          ? "Suite is running but did not finish Allow. Check Suite (other screen / behind windows), unlock Trezor, Allow Pulse Perch Everywhere, confirm address — then Connect again."
           : "Connect timed out. Open Trezor Suite, unlock the device, then Connect again.",
       );
       void probeSuite().then(setSuite);

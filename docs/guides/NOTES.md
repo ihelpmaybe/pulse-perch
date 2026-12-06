@@ -1,6 +1,6 @@
 # Notes — guides
 
-Full program notes: [HELPFUL-NOTES.md](https://github.com/ihelpmaybe/pulse-trezor/blob/main/HELPFUL-NOTES.md)
+Full program notes: [HELPFUL-NOTES.md](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/HELPFUL-NOTES.md)
 
 ## This track
 - Audience = humans, not agents — plain words, short steps

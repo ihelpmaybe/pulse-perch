@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.7",
   "type": "module",
-  "description": "Pulse Perch \u2014 PulseChain MetaMask replacement (Trezor transport today)",
+  "description": "Pulse Perch Everywhere \u2014 PulseChain MetaMask replacement (Trezor transport today)",
   "license": "MIT",
   "scripts": {
     "dev": "vite",

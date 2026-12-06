@@ -23,7 +23,7 @@ export const en = {
   chromePopupFactWallet:
     "This wallet tab you are reading is not the pop-up. Keep it open.",
   chromePopupFactBlank:
-    "“about:blank” means an empty helper window. Trezor fills it so Suite can ask you to Allow Pulse Perch.",
+    "“about:blank” means an empty helper window. Trezor fills it so Suite can ask you to Allow Pulse Perch Everywhere.",
   chromePopupFactAllow:
     "Choose Always allow for this 127.0.0.1 address — that only lets Perch open Suite’s allow window on your PC.",
   chromePopupFactSafe:
@@ -164,12 +164,12 @@ export const en = {
   localDeskSection: "This PC (zip pack)",
   localDeskBlurb:
     "Running from the Windows zip. No console window. Closing this tab stops Perch in a few seconds (so the folder unlocks). Or Quit here now.",
-  quitPulsePerch: "Quit Pulse Perch",
+  quitPulsePerch: "Quit Pulse Perch Everywhere",
   quitPulsePerchHint: "Stop the local desk on this PC",
   quittingPulsePerch: "Quitting…",
   localDeskStopped:
     "Perch stopped on this PC. You can close this browser tab.",
-  installPulsePerch: "Install Pulse Perch",
+  installPulsePerch: "Install Pulse Perch Everywhere",
   installWhenOffered: "Install (when browser offers)",
   installHintReady:
     "Desktop / home-screen app — Suite + network still required to sign.",

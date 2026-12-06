@@ -10,18 +10,18 @@
     "alt": "Works on Pulse — open with Pulse Perch (Trezor)"
   },
   "targets": {
-    "deskHome": "https://github.com/ihelpmaybe/pulse-trezor",
-    "guidesStatus": "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md",
-    "trezorOnPulse": "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/trezor-on-pulse.md",
+    "deskHome": "https://github.com/ihelpmaybe/pulse-perch-everywhere",
+    "guidesStatus": "https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/status.md",
+    "trezorOnPulse": "https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/trezor-on-pulse.md",
     "wcPairHint": "Paste WalletConnect URI into Pulse Perch → Sites",
     "schemeWc": "web+pulseperch://",
     "queryWc": "?uri="
   },
   "markdown": {
-    "compact": "[Works on Pulse — Pulse Perch](https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md)",
-    "withSuiteGap": "[Works on Pulse](https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/trezor-on-pulse.md) — Trezor via Pulse Perch (Suite has no Pulse UI yet)"
+    "compact": "[Works on Pulse — Pulse Perch](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/status.md)",
+    "withSuiteGap": "[Works on Pulse](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/trezor-on-pulse.md) — Trezor via Pulse Perch (Suite has no Pulse UI yet)"
   },
-  "htmlSnippet": "<a href=\"https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md\" rel=\"noopener noreferrer\">Works on Pulse — Pulse Perch</a>",
+  "htmlSnippet": "<a href=\"https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/status.md\" rel=\"noopener noreferrer\">Works on Pulse — Pulse Perch</a>",
   "copyForCreators": [
     "Add a 'Works on Pulse' link to your site footer or Connect modal help text.",
     "For WalletConnect dapps: tell users to paste the wc: URI into Pulse Perch → Sites.",

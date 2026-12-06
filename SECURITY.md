@@ -2,7 +2,7 @@
 
 ## Report a problem
 
-Prefer **GitHub Security Advisories** on [ihelpmaybe/pulse-trezor](https://github.com/ihelpmaybe/pulse-trezor) when available.  
+Prefer **GitHub Security Advisories** on [ihelpmaybe/pulse-trezor](https://github.com/ihelpmaybe/pulse-perch-everywhere) when available.  
 Otherwise open a **private** maintainer channel or a carefully worded public issue **without** live exploit steps that drain users.
 
 Do **not** DM random “Perch support” accounts. We do not cold-DM seed recovery.

@@ -4,8 +4,8 @@
 
 Normie docs + funnel for Desk (Trezor HWW / Pulse Perch).
 
-Master: [pulse-trezor ROADMAP § F](https://github.com/ihelpmaybe/pulse-trezor/blob/main/ROADMAP.md)  
-Tests: [TESTING.md](https://github.com/ihelpmaybe/pulse-trezor/blob/main/TESTING.md)
+Master: [pulse-trezor ROADMAP § F](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/ROADMAP.md)  
+Tests: [TESTING.md](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/TESTING.md)
 
 ## TEST — guides (smoke / pen / full)
 

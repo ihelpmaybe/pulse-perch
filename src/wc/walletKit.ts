@@ -42,13 +42,13 @@ export async function initWalletKit(projectId: string): Promise<IWalletKit> {
   kit = await WalletKit.init({
     core,
     metadata: {
-      name: "Pulse Perch",
+      name: "Pulse Perch Everywhere",
       description:
         "PulseChain-first wallet — WalletConnect peer (EVM-compatible)",
       url:
         typeof window !== "undefined"
           ? window.location.origin
-          : "https://github.com/ihelpmaybe/pulse-trezor",
+          : "https://github.com/ihelpmaybe/pulse-perch-everywhere",
       icons: [],
     },
   });

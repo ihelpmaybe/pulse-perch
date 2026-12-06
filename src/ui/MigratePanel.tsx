@@ -13,10 +13,10 @@ import {
 } from "./deskStorage";
 
 const GUIDE =
-  "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/migrate-from-eth.md";
+  "https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/migrate-from-eth.md";
 const BRIDGE = "https://bridge.pulsechain.com";
 const UNINSTALL_MM =
-  "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/UNINSTALL-METAMASK-FOR-PULSE.md";
+  "https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/UNINSTALL-METAMASK-FOR-PULSE.md";
 
 const STEPS: { id: keyof MigrateWalkState; labelKey: Parameters<typeof t>[0] }[] = [
   { id: "suiteReady", labelKey: "migrateStepSuite" },

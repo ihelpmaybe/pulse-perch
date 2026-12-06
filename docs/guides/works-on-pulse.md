@@ -21,7 +21,7 @@ With Suite gap:
 ## HTML
 
 ```html
-<a href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md" rel="noopener noreferrer"
+<a href="https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/status.md" rel="noopener noreferrer"
   >Works on Pulse — Pulse Perch</a
 >
 ```

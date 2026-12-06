@@ -39,7 +39,7 @@ Legend: `[ ]` todo · `[~]` partial · `[x]` done
 
 ## PLATFORM — sync / OS / MPC / AI → `pulse-trezor-platform`
 
-Full checklist lives in that repo’s [TODO.md](https://github.com/ihelpmaybe/pulse-trezor-platform/blob/main/TODO.md). Summary:
+Full checklist lives in that repo’s [TODO.md](https://github.com/ihelpmaybe/pulse-perch-everywhere-platform/blob/main/TODO.md). Summary:
 
 - [ ] **SYNC** Tip↔Desk watch-only + QR pair + shared tokens/RPC/bunker
 - [ ] **PLAT** Win · Android · Graphene · Linux · macOS · Web/PWA → then Ext/WC → iOS
