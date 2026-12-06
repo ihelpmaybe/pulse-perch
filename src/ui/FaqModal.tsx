@@ -17,7 +17,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "How do I start? (first time)",
-    a: "1) Connect — Start connection, Allow in Suite (other screen / taskbar OK), unlock on device. 2) Bag — balances show after you’re linked. 3) Apps — pair a site when you need a dapp (WalletConnect). Stuck waiting? Stop waiting, bring Suite forward, start again. Guides: github.com/ihelpmaybe/pulse-trezor-guides.",
+    a: "1) Connect — Start connection, Allow in Suite (other screen / taskbar OK), unlock on device. 2) Bag — balances show after you’re linked. 3) Apps — pair a site when you need a dapp (WalletConnect). Stuck waiting? Stop waiting, bring Suite forward, start again. Guides live under docs/guides in this repo.",
   },
   {
     q: "I clicked Connect but nothing happens?",

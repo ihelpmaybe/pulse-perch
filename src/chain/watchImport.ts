@@ -1,6 +1,6 @@
 /**
  * SYNC1 watch-only registry import — reject seed-like fields hard.
- * Spec: pulse-trezor-platform/SYNC1-watch-registry.md
+ * Spec: docs/sync/SYNC1-watch-registry.md
  */
 import type { Address } from "viem";
 import { isAddress } from "viem";

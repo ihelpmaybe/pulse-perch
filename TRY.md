@@ -72,9 +72,9 @@ Details: [extension/README.md](./extension/README.md)
 
 ## Guides
 
-- [What works today](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/status.md)
-- [Trezor on Pulse](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/trezor-on-pulse.md)
-- [Bridge → receive](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/bridge-receive.md)
+- [What works today](./docs/guides/status.md)
+- [Trezor on Pulse](./docs/guides/trezor-on-pulse.md)
+- [Bridge → receive](./docs/guides/bridge-receive.md)
 
 ---
 

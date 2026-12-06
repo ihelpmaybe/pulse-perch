@@ -175,7 +175,7 @@ export function SettingsModal(p: Props) {
           <p className="muted fee settings-link-row">
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/status.md"
+              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -183,7 +183,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/suite-connect.md"
+              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/suite-connect.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -191,7 +191,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/pls-on-trezor.md"
+              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/pls-on-trezor.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -199,7 +199,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/provex.md"
+              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/provex.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -207,7 +207,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/migrate-from-eth.md"
+              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/migrate-from-eth.md"
               target="_blank"
               rel="noreferrer"
             >

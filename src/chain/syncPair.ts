@@ -1,6 +1,6 @@
 /**
  * SYNC2 — QR / deep-link wrap of SYNC1 watch registry.
- * Spec: pulse-trezor-platform/SYNC2-watch-pair.md
+ * Spec: docs/sync/SYNC2-watch-pair.md
  */
 import {
   buildWatchRegistryExport,

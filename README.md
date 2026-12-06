@@ -30,7 +30,7 @@ npm run setup
 npm run dev
 ```
 
-Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: [Suite + Connect](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/suite-connect.md) · [PLS on Trezor](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/pls-on-trezor.md) · [all guides](https://github.com/ihelpmaybe/pulse-trezor-guides).
+Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: [Suite + Connect](./docs/guides/suite-connect.md) · [PLS on Trezor](./docs/guides/pls-on-trezor.md) · [all guides](./docs/guides/INDEX.md).
 
 | Artifact | Link |
 |----------|------|
@@ -58,14 +58,14 @@ Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: 
 
 ---
 
-## Sibling repos
+## Sibling / related
 
-| Repo | Role |
+| Path | Role |
 |------|------|
-| [pulse-trezor](https://github.com/ihelpmaybe/pulse-trezor) | Desk (this repo) |
-| [pulse-trezor-guides](https://github.com/ihelpmaybe/pulse-trezor-guides) | End-user guides |
-| [pulse-trezor-platform](https://github.com/ihelpmaybe/pulse-trezor-platform) | Watch registry / badge packs |
-| [pulse-trezor-suite](https://github.com/ihelpmaybe/pulse-trezor-suite) | Suite gap study |
+| [docs/guides/](./docs/guides/) | End-user guides (folded in) |
+| [docs/sync/](./docs/sync/) | Sync / pack specs (folded in) |
+| [docs/SUITE-GAP-MAP.md](./docs/SUITE-GAP-MAP.md) | Suite gap study notes |
+| [pulse-trezor-firmware](https://github.com/ihelpmaybe/pulse-trezor-firmware) | GPL firmware research (separate) |
 | [Tip-wallet](https://github.com/ihelpmaybe/Tip-wallet) | Soft Android (separate lane) |
 
 ---

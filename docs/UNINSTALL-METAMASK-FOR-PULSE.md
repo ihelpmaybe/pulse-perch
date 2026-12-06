@@ -3,7 +3,7 @@
 **Product:** Pulse Perch = bag / send / approve / swap / Sites / sign on PulseChain without MetaMask.  
 **Transport today:** Trezor → Suite → Connect 10 (hardware path; not a software HD costume).
 
-Guides: [What works today](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/status.md) · [Bridge → receive](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/bridge-receive.md) · [ProveX](https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/provex.md)
+Guides: [What works today](./guides/status.md) · [Bridge → receive](./guides/bridge-receive.md) · [ProveX](./guides/provex.md)
 
 ## When you’re ready
 

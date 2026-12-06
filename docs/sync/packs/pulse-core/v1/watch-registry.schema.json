@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ihelpmaybe/pulse-trezor-platform/packs/pulse-core/v1/watch-registry.schema.json",
+  "title": "Pulse watch-only registry (SYNC1)",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "kind",
+    "version",
+    "schemeId",
+    "chainId",
+    "walletFingerprint",
+    "highestIndexSeen",
+    "exportedAt",
+    "accounts"
+  ],
+  "properties": {
+    "kind": {
+      "const": "pulse-watch-registry"
+    },
+    "version": {
+      "const": 1
+    },
+    "schemeId": {
+      "type": "string",
+      "enum": ["pqq-metamask-bip44-v1", "pqq-stake-isolated-v1"]
+    },
+    "chainId": {
+      "type": "integer",
+      "enum": [369, 943]
+    },
+    "walletFingerprint": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "highestIndexSeen": {
+      "type": "integer",
+      "minimum": -1
+    },
+    "exportedAt": {
+      "type": "string",
+      "minLength": 10
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "accounts": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/account" }
+    },
+    "watch": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/account" }
+      ]
+    },
+    "addressBook": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["address"],
+        "properties": {
+          "address": { "$ref": "#/$defs/ethAddress" },
+          "label": { "type": "string", "maxLength": 64 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "ethAddress": {
+      "type": "string",
+      "pattern": "^0x[a-fA-F0-9]{40}$"
+    },
+    "account": {
+      "type": "object",
+      "required": ["address"],
+      "properties": {
+        "address": { "$ref": "#/$defs/ethAddress" },
+        "index": { "type": "integer", "minimum": 0 },
+        "derivationIndex": { "type": "integer", "minimum": 0 },
+        "derivationPath": {
+          "type": "string",
+          "pattern": "^m/"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^m/"
+        },
+        "schemeId": {
+          "type": "string",
+          "enum": ["pqq-metamask-bip44-v1", "pqq-stake-isolated-v1"]
+        },
+        "label": { "type": "string", "maxLength": 64 }
+      },
+      "additionalProperties": true
+    }
+  }
+}
