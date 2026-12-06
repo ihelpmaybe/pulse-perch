@@ -2,9 +2,10 @@
 :root {
   color-scheme: dark;
   /* Pulse neon — magenta / violet (mascot has no cyan).
-     Text accents tuned for WCAG AA on --card/#3d2d1b showcase chips. */
+     Text accents stay light for AA on dark cards; solid fill stays dark for light-on-fill buttons. */
   --pulse: #ff7ae3;
-  --pulse-dim: #f0a8dc;
+  --pulse-dim: #ffb8ec;
+  --pulse-solid: #9a167f;
   --pulse-glow: rgba(255, 122, 227, 0.22);
   --violet: #9505fa; /* PulseChain Electric Violet */
   --green: #3dff6a;
