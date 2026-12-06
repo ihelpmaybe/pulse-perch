@@ -1,0 +1,25 @@
+{
+  "kind": "pulse-watch-registry",
+  "version": 1,
+  "schemeId": "pqq-metamask-bip44-v1",
+  "chainId": 369,
+  "walletFingerprint": "trezor:example-device",
+  "highestIndexSeen": 0,
+  "exportedAt": "2026-11-23T08:00:00.000Z",
+  "notes": "Example only â€” replace address with your own.",
+  "accounts": [
+    {
+      "address": "0x73d0385F4d8E00C5e6504C6030F47BF6212736A8",
+      "index": 0,
+      "derivationPath": "m/44'/60'/0'/0/0",
+      "schemeId": "pqq-metamask-bip44-v1",
+      "label": "Account #1"
+    }
+  ],
+  "watch": {
+    "address": "0x73d0385F4d8E00C5e6504C6030F47BF6212736A8",
+    "index": 0,
+    "derivationPath": "m/44'/60'/0'/0/0"
+  },
+  "addressBook": []
+}

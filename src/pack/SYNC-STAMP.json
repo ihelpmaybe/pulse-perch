@@ -1,12 +1,13 @@
 {
   "syncedAt": "2026-11-25T00:47:36.002Z",
   "desk": "src/pack",
-  "platform": "pulse-trezor-platform/packs/pulse-core/v1",
+  "platform": "docs/sync/packs/pulse-core/v1 (folded; was pulse-trezor-platform)",
   "actions": [
     "copied indexer.json platform → desk",
     "tokenlist.json already aligned",
     "pushed rpc.json desk → platform (670c6ccdd808)",
-    "pushed deeplinks.json desk → platform"
+    "pushed deeplinks.json desk → platform",
+    "2026-12-06 folded platform keepers into docs/sync; archived platform repo"
   ],
   "hashes": {
     "tokenlist": "e9c57fbe7946",

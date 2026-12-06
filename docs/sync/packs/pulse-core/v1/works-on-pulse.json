@@ -1,0 +1,35 @@
+{
+  "packId": "pulse-core",
+  "kind": "works-on-pulse-badge",
+  "version": "1.0.1",
+  "updated": "2026-12-06",
+  "doc": "Embeddable 'Works on Pulse' badge + deep links for Pulse Perch (Desk). No Tip. No fake Suite branding.",
+  "badge": {
+    "label": "Works on Pulse",
+    "sublabel": "Open in Pulse Perch",
+    "alt": "Works on Pulse — open with Pulse Perch (Trezor)"
+  },
+  "targets": {
+    "deskHome": "https://github.com/ihelpmaybe/pulse-trezor",
+    "guidesStatus": "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md",
+    "trezorOnPulse": "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/trezor-on-pulse.md",
+    "wcPairHint": "Paste WalletConnect URI into Pulse Perch → Sites",
+    "schemeWc": "web+pulseperch://",
+    "queryWc": "?uri="
+  },
+  "markdown": {
+    "compact": "[Works on Pulse — Pulse Perch](https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md)",
+    "withSuiteGap": "[Works on Pulse](https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/trezor-on-pulse.md) — Trezor via Pulse Perch (Suite has no Pulse UI yet)"
+  },
+  "htmlSnippet": "<a href=\"https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md\" rel=\"noopener noreferrer\">Works on Pulse — Pulse Perch</a>",
+  "copyForCreators": [
+    "Add a 'Works on Pulse' link to your site footer or Connect modal help text.",
+    "For WalletConnect dapps: tell users to paste the wc: URI into Pulse Perch → Sites.",
+    "Do not brand as Trezor Suite. Perch is the Pulse face; Suite hosts the device."
+  ],
+  "forbidden": [
+    "Trezor Suite for Pulse",
+    "Official Suite Pulse",
+    "Seed paste / software HD as Trezor"
+  ]
+}

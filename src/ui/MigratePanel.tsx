@@ -1,6 +1,6 @@
 /**
  * Migrate-from-ETH walk as desk product (Advanced mode).
- * Guide text stays in pulse-trezor-guides; this is the clickable checklist.
+ * Guide text lives in docs/guides; this is the clickable checklist.
  */
 import { useEffect, useState } from "react";
 import type { DeskChainId } from "../chain/client";
@@ -13,7 +13,7 @@ import {
 } from "./deskStorage";
 
 const GUIDE =
-  "https://github.com/ihelpmaybe/pulse-trezor-guides/blob/main/migrate-from-eth.md";
+  "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/migrate-from-eth.md";
 const BRIDGE = "https://bridge.pulsechain.com";
 const UNINSTALL_MM =
   "https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/UNINSTALL-METAMASK-FOR-PULSE.md";

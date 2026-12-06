@@ -23,7 +23,7 @@ Do **not** reread END-TO-END / ROADMAP / ADOPTION unless planning.
 - Announce: `Taking PRIORITY #N …` **or** `Taking HIVE H# …` then implement **only** that id.  
 - Name the **OSS/vault row** you’re wrapping; feature must serve **PulseChain / HEX / PulseX / ProveX**.  
 - Smallest slice → smoke evidence → tick **repo TODO + PRIORITY or HIVE row** → stop.  
-- Shared packs → `pulse-trezor-platform`. No fake Trezor HD. No Suite redistribute.  
+- Shared packs → `src/pack/` + `docs/sync/`. No fake Trezor HD. No Suite redistribute.  
 - SYNC watch-only; AI never holds keys.  
 - BONUS / P4 only after Gate 1–2. Parallel agents = **different # / H#**.  
 
@@ -41,19 +41,16 @@ When driving **Pulse Perch** (this app’s wallet face):
 
 - **Hive never empty:** if SPARE is thin, run the SPARE generator in PULSE-HIVE.md.
 
-## Sibling repos
+## Sibling / folded
 
-| Repo | Role |
+| Path | Role |
 |------|------|
-| `pulse-trezor` | Desk (this) |
-| `Tip-wallet` | Android soft |
-| `pulse-trezor-platform` | Sync / OS / MPC / AI |
-| `pulse-trezor-firmware` | GPL firmware |
-| `pulse-trezor-suite` | Suite study (no redistribute) |
+| `pulse-trezor` | Desk (this) — guides under `docs/guides/`, sync specs under `docs/sync/` |
+| `pulse-trezor-firmware` | GPL firmware research (separate repo) |
+| `Tip-wallet` | Soft Android |
 | `hexican-rescue` | Bunker registry |
-| `pulse-trezor-guides` | Docs |
 
-Each has its own `TODO.md` + `AGENTS.md`. Open the repo that owns the task.
+Former `pulse-trezor-guides` / `pulse-trezor-platform` / `pulse-trezor-suite` keepers live in this tree; those GitHubs are archived.
 
 ## Contributors
 
