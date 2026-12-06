@@ -11,21 +11,18 @@ export function ShowcaseBanner() {
     <div className="showcase-banner" role="status">
       <strong>Showcase only</strong>
       {" — "}
-      look around here. Do not Connect a Trezor on GitHub Pages.
+      look around here. Do not Connect a Trezor on this page.
       {" "}
       <a href={PERCH_RELEASES} target="_blank" rel="noreferrer">
         Download the Windows zip
       </a>
-      {" → "}
+      {" → run "}
       <code>Open-Pulse-Perch.cmd</code>
-      {" (localhost) · or "}
+      {" on your PC · "}
       <a href={PERCH_INSTALL} target="_blank" rel="noreferrer">
-        INSTALL.md
+        full install notes
       </a>
-      {" · builders: "}
-      <code>npm run dev</code>
-      {" on "}
-      <code>127.0.0.1</code>.
+      .
     </div>
   );
 }

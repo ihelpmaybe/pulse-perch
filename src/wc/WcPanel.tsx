@@ -391,7 +391,7 @@ export function WcPanel({
       <div className="card">
         <p className="muted">
           Showcase — WalletConnect / Sites only after you run Perch locally
-          (zip → Open-Pulse-Perch.cmd or npm run dev). Allowlist localhost on
+          (Windows zip → Open-Pulse-Perch.cmd on your PC). Allowlist localhost on
           your Reown project — not github.io.
         </p>
         <p>
