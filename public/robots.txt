@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /ops
+Disallow: /admin
+
+Sitemap: https://ihelpmaybe.github.io/pulse-trezor/sitemap.xml

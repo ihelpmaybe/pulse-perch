@@ -14,7 +14,8 @@ Zip + SHA256 land at `dist-ext/pulse-perch-extension-<version>.zip` (and `.sha25
 Release packs: bump `manifest.json` → `npm run ext:pack` → record SHA256 here.
 Prior: `extension-0.1.3` SHA256 `ee20f658b4c79ea15b7a69f1278f42d238a8a152d251489031e3ff31e7a6d595`
 Prior: **0.1.4** SHA256 `68a6acd19a0df9c9596d99c4ece6f6283c27f4b6045d339f8f5dc644bae52f42` — cached `eth_accounts` (theater; killed in 0.1.5).
-Current pack: **0.1.5** SHA256 `74b742d18acba67f3f3c1f1179c0d363d5d53943a32460624605a65cb0f96f90` — offscreen desk bridge; storage may hint `eth_chainId` / `net_version` only; **`eth_accounts` returns `[]` when desk+offscreen are cold** (no fake connected wallet).
+Prior **0.1.5** SHA256 `74b742d18acba67f3f3c1f1179c0d363d5d53943a32460624605a65cb0f96f90` — offscreen desk bridge; storage may hint `eth_chainId` / `net_version` only; **`eth_accounts` returns `[]` when desk+offscreen are cold** (no fake connected wallet).
+Current pack: **0.1.7** (manifest aligned with desk `package.json`; rebuild `npm run ext:pack` for a fresh zip + SHA).
 
 ## Install (Load unpacked)
 1. `npm run dev` (desk on `:5174`) — or open your hosted Perch build

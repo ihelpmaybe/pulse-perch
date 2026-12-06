@@ -56,7 +56,7 @@ Get test PLS from a Pulse testnet faucet if the bag is empty.
 
 Sites that only look for MetaMask. Prefer **Sites (WalletConnect)** when the dapp supports it.
 
-**Preferred:** build current **0.1.5** locally:
+**Preferred:** build current **0.1.7** locally:
 
 ```bash
 npm run ext:pack

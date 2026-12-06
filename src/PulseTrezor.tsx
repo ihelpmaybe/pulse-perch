@@ -25,13 +25,12 @@ import {
   loadAddressBook,
   type BookEntry,
 } from "./chain/addressBook";
-import { type ScanToken } from "./chain/portfolio";
-import { type PackToken } from "./chain/tokens";
 import { loadFavorites, loadWalletFavorites } from "./chain/favorites";
 import { fetchTokenUsdHints, type PriceHint } from "./chain/prices";
 import { type BagTab } from "./ui/BagPanel";
 import { PulseDeskShell } from "./ui/PulseDeskShell";
 import { buildDeskStatus } from "./ui/deskStatus";
+import { resolveSelectedToken } from "./ui/resolveSelectedToken";
 import {
   type A11yPrefs,
   type ThemePref,
@@ -234,48 +233,18 @@ export function PulseTrezor({
   } = bag;
   bagRefreshRef.current = refreshBalances;
 
-  const selectedCore: PackToken | null =
-    asset === "PLS"
-      ? null
-      : tokenRows.find(
-          (r) => r.token.address.toLowerCase() === asset.toLowerCase(),
-        )?.token ?? null;
-  const selectedExtra: ScanToken | null =
-    asset === "PLS" || selectedCore
-      ? null
-      : (fullBag?.tokens.find(
-          (t) => t.address.toLowerCase() === asset.toLowerCase(),
-        ) ?? null);
+  const selectedToken = resolveSelectedToken({
+    asset,
+    tokenRows,
+    fullBagTokens: fullBag?.tokens,
+    customRows,
+  });
   const selectedCustom =
-    asset === "PLS" || selectedCore || selectedExtra
+    asset === "PLS"
       ? null
       : (customRows.find(
           (r) => r.token.address.toLowerCase() === asset.toLowerCase(),
         )?.token ?? null);
-  const selectedToken: {
-    address: string;
-    decimals: number;
-    symbol: string;
-  } | null = selectedCore
-    ? {
-        address: selectedCore.address,
-        decimals: selectedCore.decimals,
-        symbol: selectedCore.symbol,
-      }
-    : selectedExtra
-      ? {
-          address: selectedExtra.address,
-          decimals: selectedExtra.decimals,
-          symbol: selectedExtra.symbol,
-        }
-      : selectedCustom
-        ? {
-            address: selectedCustom.address,
-            decimals: selectedCustom.decimals,
-            symbol: selectedCustom.symbol,
-          }
-        : null;
-
 
   const send = useDeskSend({
     session,
@@ -284,7 +253,7 @@ export function PulseTrezor({
     currencySymbol: pack.currency.symbol,
     asset,
     selectedToken,
-    selectedCustom: selectedCustom ?? null,
+    selectedCustom,
     balance,
     tokenRows,
     customRows,

@@ -129,7 +129,7 @@ export function SettingsModal(p: Props) {
 
         <h4 className="settings-section">About</h4>
         <p className="muted fee">
-          Pulse Perch · v0.1.0 · hardware path · no phone-home · no seed in
+          Pulse Perch · v0.1.7 · hardware path · no phone-home · no seed in
           browser · local prefs only
         </p>
         <div className="settings-actions">

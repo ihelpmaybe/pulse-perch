@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "pulse-trezor",
+  "name": "Pulse Perch",
+  "visit_slug": "perch",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/pulse-trezor",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/pulse-trezor/" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": ["."],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Showcase Pages face is Connect-off. Real wallet = local desk / release zip. Extension is lab sideload only."
+}

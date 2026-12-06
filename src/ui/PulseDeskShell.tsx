@@ -9,6 +9,7 @@ import { MigratePanel } from "./MigratePanel";
 import { FaqModal } from "./FaqModal";
 import { OtherSoftwareModal } from "./OtherSoftwareModal";
 import { CoreFooter } from "./CoreFooter";
+import { HubFooter } from "./HubFooter";
 import { SwapPanel } from "./SwapPanel";
 import { SendPanel } from "./SendPanel";
 import { BagPanel, type BagTab } from "./BagPanel";
@@ -555,6 +556,7 @@ export function PulseDeskShell(p: PulseDeskShellProps) {
       </div>
 
       <CoreFooter />
+      <HubFooter />
       <FaqModal open={faqOpen} onClose={() => setFaqOpen(false)} />
       <OtherSoftwareModal
         open={softwareOpen}

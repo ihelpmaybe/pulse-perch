@@ -236,16 +236,10 @@ export function WcPanelBody(p: WcPanelBodyProps) {
               </label>
             ) : null}
             {phishingWarn(proposal.params.proposer.metadata.url) ? (
-              <label className="hide-zero">
-                <input
-                  type="checkbox"
-                  checked={blindAck}
-                  onChange={(e) => setBlindAck(e.target.checked)}
-                />
-                <span>
-                  I understand the origin warn — still approve this session
-                </span>
-              </label>
+              <p className="warn-line" role="alert">
+                Hard block — phishing / hostile origin pattern. Reject this
+                session. No override.
+              </p>
             ) : null}
             <div className="row">
               <button
@@ -253,17 +247,16 @@ export function WcPanelBody(p: WcPanelBodyProps) {
                 className="btn"
                 disabled={
                   busy ||
-                  (!!phishingWarn(proposal.params.proposer.metadata.url) &&
-                    !blindAck) ||
+                  !!phishingWarn(proposal.params.proposer.metadata.url) ||
                   (!!proposalVerify?.face.needsAck && !verifyAck)
                 }
                 onClick={() => void onApproveSession()}
                 title={
-                  (phishingWarn(proposal.params.proposer.metadata.url) &&
-                    !blindAck) ||
-                  (proposalVerify?.face.needsAck && !verifyAck)
-                    ? "Check the Verify / origin warn first"
-                    : undefined
+                  phishingWarn(proposal.params.proposer.metadata.url)
+                    ? "Blocked — origin looks hostile"
+                    : proposalVerify?.face.needsAck && !verifyAck
+                      ? "Check the Verify warn first"
+                      : undefined
                 }
               >
                 Approve session
