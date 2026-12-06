@@ -258,7 +258,7 @@ export function useDeskConnect(opts: {
   }) {
     if (isShowcase()) {
       setErr(
-        `Showcase only — run local (zip / npm run dev) to load accounts. ${PERCH_RELEASES}`,
+        `Showcase only — download the Windows zip and run Open-Pulse-Perch.cmd on your PC to load accounts. ${PERCH_RELEASES}`,
       );
       return;
     }
@@ -358,7 +358,7 @@ export function useDeskConnect(opts: {
   function onConnect() {
     if (isShowcase()) {
       setErr(
-        `Showcase only — download the zip and Open-Pulse-Perch.cmd (or npm run dev) to Connect. ${PERCH_RELEASES}`,
+        `Showcase only — download the Windows zip and run Open-Pulse-Perch.cmd on your PC to Connect. ${PERCH_RELEASES}`,
       );
       return;
     }
