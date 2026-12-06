@@ -1,10 +1,11 @@
 /* Extracted from styles.css — tokens-shell.css */
 :root {
   color-scheme: dark;
-  /* Pulse neon — magenta / violet (mascot has no cyan) */
-  --pulse: #ff2bd6;
-  --pulse-dim: #c41aa8;
-  --pulse-glow: rgba(255, 43, 214, 0.22);
+  /* Pulse neon — magenta / violet (mascot has no cyan).
+     Text accents tuned for WCAG AA on --card/#3d2d1b showcase chips. */
+  --pulse: #ff7ae3;
+  --pulse-dim: #f0a8dc;
+  --pulse-glow: rgba(255, 122, 227, 0.22);
   --violet: #9505fa; /* PulseChain Electric Violet */
   --green: #3dff6a;
   --bg: #07060c;
