@@ -1,9 +1,9 @@
 # What works today — Pulse Perch
 
 **Updated:** 2026-11-23  
-**Product:** Pulse Perch (Desk) — PulseChain wallet face for Trezor. Suite is the device host; Perch is the Pulse UI.
+**Product:** Pulse Perch Everywhere (Desk) — PulseChain wallet face for Trezor. Suite is the device host; Perch is the Pulse UI.
 
-Shareable one-liner: **Suite doesn’t list Pulse yet — use Pulse Perch + Suite + Trezor.**
+Shareable one-liner: **Suite doesn’t list Pulse yet — use Pulse Perch Everywhere + Suite + Trezor.**
 
 ---
 

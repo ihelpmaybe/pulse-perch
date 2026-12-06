@@ -1,7 +1,7 @@
-# Pulse Perch — browser extension (lab / sideload)
+# Pulse Perch Everywhere — browser extension (lab / sideload)
 
 Cross-origin `window.ethereum` for sites that only look for MetaMask.  
-Signs go through Pulse Perch desk (visible tab **or** MV3 offscreen iframe) → Trezor Suite → device. No soft-seed in the extension.
+Signs go through Pulse Perch Everywhere desk (visible tab **or** MV3 offscreen iframe) → Trezor Suite → device. No soft-seed in the extension.
 
 Chrome Web Store listing is **not** submitted yet — see [docs/EXT-CWS-READY.md](../docs/EXT-CWS-READY.md). Privacy draft: [PRIVACY.md](./PRIVACY.md).
 
@@ -22,7 +22,7 @@ Current pack: **0.1.7** (manifest aligned with desk `package.json`; rebuild `npm
 2. Chrome → **Extensions** → Developer mode → **Load unpacked** → this `extension/` folder  
    (or unzip the release pack and load that folder)
 3. Lab shortcut: `scripts\chrome-ext-lab.ps1` (CDP `:9233`, profile `tmp-chrome-ext-lab2`)  
-   Chrome 157+ often ignores `--load-extension` — if Pulse Perch is missing, **Load unpacked** once on `chrome://extensions`.
+   Chrome 157+ often ignores `--load-extension` — if Pulse Perch Everywhere is missing, **Load unpacked** once on `chrome://extensions`.
 4. Open Perch → Connect Trezor once (seeds offscreen iframe + chain hint)
 5. You may close the visible desk tab — **accounts stay empty unless offscreen/desk answers**; signs use offscreen or re-open desk
 6. Open a Pulse dapp → Connect wallet needs live desk/offscreen (not storage theater)

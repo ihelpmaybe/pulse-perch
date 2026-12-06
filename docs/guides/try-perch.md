@@ -1,8 +1,8 @@
 # Try Pulse Perch
 
-**Shareable one-liner:** Suite doesn’t list Pulse yet — use **Pulse Perch** + Suite + Trezor (no MetaMask).
+**Shareable one-liner:** Suite doesn’t list Pulse yet — use **Pulse Perch Everywhere** + Suite + Trezor (no MetaMask).
 
-Full steps live with the desk repo: **[TRY.md](https://github.com/ihelpmaybe/pulse-trezor/blob/main/TRY.md)**
+Full steps live with the desk repo: **[TRY.md](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/TRY.md)**
 
 ### Short version
 

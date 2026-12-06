@@ -28,7 +28,7 @@ jobs:
       - run: node node_modules/esbuild/install.js
       - name: Build for GitHub Pages (showcase — no Connect)
         env:
-          BASE_PATH: /pulse-trezor/
+          BASE_PATH: /pulse-perch-everywhere/
           VITE_SHOWCASE: "1"
         run: npm run build
       - uses: actions/upload-pages-artifact@v3

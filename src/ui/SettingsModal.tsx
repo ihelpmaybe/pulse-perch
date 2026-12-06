@@ -129,7 +129,7 @@ export function SettingsModal(p: Props) {
 
         <h4 className="settings-section">About</h4>
         <p className="muted fee">
-          Pulse Perch · v0.1.7 · hardware path · no phone-home · no seed in
+          Pulse Perch Everywhere · v0.1.7 · hardware path · no phone-home · no seed in
           browser · local prefs only
         </p>
         <div className="settings-actions">
@@ -175,7 +175,7 @@ export function SettingsModal(p: Props) {
           <p className="muted fee settings-link-row">
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/status.md"
+              href="https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/status.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -183,7 +183,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/suite-connect.md"
+              href="https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/suite-connect.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -191,7 +191,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/pls-on-trezor.md"
+              href="https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/pls-on-trezor.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -199,7 +199,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/provex.md"
+              href="https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/provex.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -207,7 +207,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/guides/migrate-from-eth.md"
+              href="https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/guides/migrate-from-eth.md"
               target="_blank"
               rel="noreferrer"
             >
@@ -215,7 +215,7 @@ export function SettingsModal(p: Props) {
             </a>
             <a
               className="link"
-              href="https://github.com/ihelpmaybe/pulse-trezor/blob/main/docs/UNINSTALL-METAMASK-FOR-PULSE.md"
+              href="https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/docs/UNINSTALL-METAMASK-FOR-PULSE.md"
               target="_blank"
               rel="noreferrer"
             >

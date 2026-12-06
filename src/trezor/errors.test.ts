@@ -74,7 +74,7 @@ describe("reconcileErrWithSuite", () => {
 
   it("keeps honest Allow timeouts that already name Suite running", () => {
     const msg =
-      "Suite is running but did not finish Allow. Check Suite, Allow Pulse Perch, then Load accounts again.";
+      "Suite is running but did not finish Allow. Check Suite, Allow Pulse Perch Everywhere, then Load accounts again.";
     expect(reconcileErrWithSuite(msg, "ok")).toBe(msg);
   });
 

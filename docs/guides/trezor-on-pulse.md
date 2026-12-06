@@ -35,7 +35,7 @@ Details for maintainers: [Suite gap map](../SUITE-GAP-MAP.md) (public `coins-eth
 
 ## First-run
 
-Full device link: **[Suite + Connect](./suite-connect.md)**. Clone → run: **[Try Perch](./try-perch.md)** / desk [TRY.md](https://github.com/ihelpmaybe/pulse-trezor/blob/main/TRY.md). Custody without MetaMask: **[PLS on Trezor](./pls-on-trezor.md)**.
+Full device link: **[Suite + Connect](./suite-connect.md)**. Clone → run: **[Try Perch](./try-perch.md)** / desk [TRY.md](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/TRY.md). Custody without MetaMask: **[PLS on Trezor](./pls-on-trezor.md)**.
 
 1. Install / open **Trezor Suite** (Desktop preferred).
 2. Unlock your Trezor in Suite.

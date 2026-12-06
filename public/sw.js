@@ -1,5 +1,5 @@
 /* Pulse Perch — offline shell. Cache app shell + same-origin assets; never RPC/API.
- * Paths are scope-relative so GitHub Pages (/pulse-trezor/) and root both work. */
+ * Paths are scope-relative so GitHub Pages (/pulse-perch-everywhere/) and root both work. */
 const CACHE = "pulse-perch-shell-v6";
 
 function scopeBase() {

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/ihelpmaybe/pulse-trezor-platform/packs/pulse-core/v1/watch-registry.schema.json",
+  "$id": "https://github.com/ihelpmaybe/pulse-perch-everywhere-platform/packs/pulse-core/v1/watch-registry.schema.json",
   "title": "Pulse watch-only registry (SYNC1)",
   "type": "object",
   "additionalProperties": true,

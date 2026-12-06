@@ -4,7 +4,7 @@
  * Hosts that want the UI: npm the package and mount `AiPolicyPanel` themselves.
  */
 const AI_MODULE_GITHUB =
-  "https://github.com/ihelpmaybe/pulse-trezor/tree/main/src/ai";
+  "https://github.com/ihelpmaybe/pulse-perch-everywhere/tree/main/src/ai";
 
 const INSTALL_CMD =
   "npm i github:ihelpmaybe/pulse-trezor  # then mount AiPolicyPanel";

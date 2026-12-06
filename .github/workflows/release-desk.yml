@@ -42,10 +42,10 @@ jobs:
           cat > "$NOTES" <<EOF
           ## Pulse Perch desk ${VER}
 
-          **Install (no coding):** [INSTALL.md](https://github.com/ihelpmaybe/pulse-trezor/blob/main/INSTALL.md)
+          **Install (no coding):** [INSTALL.md](https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/INSTALL.md)
 
           - Wallet: unzip \`pulse-perch-${VER}-web.zip\` → double-click \`Open-Pulse-Perch.cmd\` (localhost)
-          - Showcase peek (no Connect): https://ihelpmaybe.github.io/pulse-trezor/
+          - Showcase peek (no Connect): https://ihelpmaybe.github.io/pulse-perch-everywhere/
           - Unlock Trezor Suite before Connect. No seed in the browser.
 
           SHA256 files attached. MIT · PRIVACY · SECURITY

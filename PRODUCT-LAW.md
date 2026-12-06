@@ -1,22 +1,22 @@
 # PRODUCT LAW — Pulse Perch
 
-**Pulse Perch** is a **MetaMask replacement for PulseChain**.
+**Pulse Perch Everywhere** is a **MetaMask replacement for PulseChain**.
 
 ## Naming (forward)
 
 | Layer | Name | Rule |
 |-------|------|------|
-| **Product (public)** | **Pulse Perch** | What users see. Entitled-cute; our spot on Pulse. No Suite / Desk / vendor lock-in. |
+| **Product (public)** | **Pulse Perch Everywhere** | What users see. Entitled-cute; our spot on Pulse. No Suite / Desk / vendor lock-in. |
 | **Transport (internal)** | Trezor Connect → Suite *today* | Swappable. May become another HWW / bridge later. Do not put the transport brand in the product name. |
 | **Operator tooling** | Desk | Vault/TTS operator board only — not this product’s public name. |
 
-Code/package ids may still say `pulse-trezor` / `PulseTrezor` — those are internals. Face copy + WC peer + Suite Allow title = **Pulse Perch**.
+Code/package ids may still say `pulse-trezor` / `PulseTrezor` — those are internals. Face copy + WC peer + Suite Allow title = **Pulse Perch Everywhere**.
 
 ## Definition of done
 
 A user can do normal Pulse life (**bag, send, approve, swap, connect to Pulse sites, sign**) **without MetaMask installed**.
 
-Opening PulseX / HEX / ProveX in a browser is fine. Reinstalling or depending on **MetaMask** is not. Sites connect to **Pulse Perch**; it signs on the current transport (Trezor today).
+Opening PulseX / HEX / ProveX in a browser is fine. Reinstalling or depending on **MetaMask** is not. Sites connect to **Pulse Perch Everywhere**; it signs on the current transport (Trezor today).
 
 ## Forbidden
 
@@ -29,7 +29,7 @@ Opening PulseX / HEX / ProveX in a browser is fine. Reinstalling or depending on
 ## Required stack (prefer existing)
 
 1. Signing transport: Trezor Connect 10 → Suite *for now* (dont-pretend) — replaceable later
-2. Site connect: WalletConnect (or injected provider) so PulseX / HEX / ProveX talk to Pulse Perch, not MetaMask
+2. Site connect: WalletConnect (or injected provider) so PulseX / HEX / ProveX talk to Pulse Perch Everywhere, not MetaMask
 3. In-desk actions: send, approve. Optional convenience DEX UIs later — **not** a substitute for site-connect
 4. RPC + balances stay on face
 

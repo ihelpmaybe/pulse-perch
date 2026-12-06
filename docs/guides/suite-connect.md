@@ -1,6 +1,6 @@
 # Suite + Connect (first run)
 
-Pulse Perch talks to your Trezor through **Trezor Suite** (Connect). You do **not** install a separate “Trezor Bridge” app for modern Suite desktop — Suite hosts the device link.
+Pulse Perch Everywhere talks to your Trezor through **Trezor Suite** (Connect). You do **not** install a separate “Trezor Bridge” app for modern Suite desktop — Suite hosts the device link.
 
 **Need:** Trezor Suite (desktop), unlocked Trezor, Perch open.
 

@@ -14,7 +14,7 @@ export function isShowcase(): boolean {
 }
 
 export const PERCH_RELEASES =
-  "https://github.com/ihelpmaybe/pulse-trezor/releases/latest";
-export const PERCH_REPO = "https://github.com/ihelpmaybe/pulse-trezor";
+  "https://github.com/ihelpmaybe/pulse-perch-everywhere/releases/latest";
+export const PERCH_REPO = "https://github.com/ihelpmaybe/pulse-perch-everywhere";
 export const PERCH_INSTALL =
-  "https://github.com/ihelpmaybe/pulse-trezor/blob/main/INSTALL.md";
+  "https://github.com/ihelpmaybe/pulse-perch-everywhere/blob/main/INSTALL.md";
