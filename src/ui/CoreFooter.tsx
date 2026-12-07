@@ -17,8 +17,9 @@ export const FOOTER_CORE_IDS = [
 
 export function CoreFooter() {
   return (
-    <footer className="core-footer">
+    // Complementary — tip jar (HubFooter/footer.js) stays the only contentinfo
+    <aside className="core-footer" aria-label="Privacy">
       <p className="core-footer-boast">{t("noCollect")}</p>
-    </footer>
+    </aside>
   );
 }

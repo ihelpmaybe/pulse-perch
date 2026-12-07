@@ -227,7 +227,7 @@ export function PulseDeskShell(p: PulseDeskShellProps) {
         onForget={onForget}
         chainId={chainId}
       />
-      <div className="grid">
+      <main className="grid">
         <DevicePanel
           showTestnet={showTestnet}
           chainId={chainId}
@@ -567,7 +567,7 @@ export function PulseDeskShell(p: PulseDeskShellProps) {
             ) : null}
           </div>
         </section>
-      </div>
+      </main>
 
       <CoreFooter />
       <HubFooter />
