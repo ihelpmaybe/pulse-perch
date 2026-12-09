@@ -16,8 +16,9 @@ function Resolve-UserEnvRoot {
     return (Resolve-Path $env:TREZOR_USER_ENV).Path
   }
   $candidates = @(
-    "c:\Users\user\Desktop\windows-clone\_incoming\wallet-steal\trezor-user-env",
-    (Join-Path $PSScriptRoot "..\..\..\windows-clone\_incoming\wallet-steal\trezor-user-env")
+    (Join-Path $PSScriptRoot "..\..\..\windows-clone\_incoming\wallet-steal\trezor-user-env"),
+    (Join-Path (Split-Path $PSScriptRoot -Parent) "_incoming\wallet-steal\trezor-user-env"),
+    (Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) "_incoming\wallet-steal\trezor-user-env")
   )
   foreach ($c in $candidates) {
     if (Test-Path (Join-Path $c "docker\compose.yml")) { return (Resolve-Path $c).Path }
