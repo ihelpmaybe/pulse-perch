@@ -1,6 +1,6 @@
 # Agent / AI instructions (Pulse Trezor program)
 
-You are helping **ihelpmaybe** and contributor **[@togosh](https://github.com/togosh)** on the PulseChain ↔ Trezor program.
+You are helping **ihelpmaybe** on the PulseChain ↔ Trezor program.
 
 ## Efficiency (read once)
 
@@ -55,4 +55,3 @@ Former `pulse-trezor-guides` / `pulse-trezor-platform` / `pulse-trezor-suite` ke
 ## Contributors
 
 - [@ihelpmaybe](https://github.com/ihelpmaybe) — owner
-- [@togosh](https://github.com/togosh) — contributor (welcome to drive TODO items with AI credits)

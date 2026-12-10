@@ -128,7 +128,7 @@ Legend: **Solo** = one agent · **Parallel OK** = different rows same band only 
 
 **Spare / end-of-month tokens / non-Trezor Pulse work / blocked here:** open **[PULSE-HIVE.md](./PULSE-HIVE.md)** and claim an **H#**. Hive = **all PulseChain**, not just Trezor.
 
-## Suggested split (@ihelpmaybe vs @togosh)
+## Suggested split (solo / parallel agents)
 
 | Band | Owner bias |
 |------|------------|

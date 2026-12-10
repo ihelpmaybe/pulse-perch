@@ -189,4 +189,3 @@ See [BUILD-EFFICIENCY.md](./BUILD-EFFICIENCY.md). Shared packs in platform; don�
 ## Contributors
 
 - Owner: [@ihelpmaybe](https://github.com/ihelpmaybe)
-- Contributor: [@togosh](https://github.com/togosh) — may point AI at any repo; start at that repo `AGENTS.md` → `TODO.md` (different rows if parallel).

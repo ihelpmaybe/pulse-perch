@@ -3,7 +3,6 @@
 | GitHub | Role |
 |--------|------|
 | [@ihelpmaybe](https://github.com/ihelpmaybe) | Owner / program lead |
-| [@togosh](https://github.com/togosh) | Contributor — may run AI agents against TODOs when credits allow |
 
 ## For contributors
 

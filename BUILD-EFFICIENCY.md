@@ -1,6 +1,6 @@
 # Build efficiency — reduce tokens, no redo
 
-For humans and AI (@ihelpmaybe, @togosh). **Forward-looking once > re-explaining forever.**
+For humans and AI (@ihelpmaybe). **Forward-looking once > re-explaining forever.**
 
 ---
 
@@ -85,7 +85,7 @@ For humans and AI (@ihelpmaybe, @togosh). **Forward-looking once > re-explaining
 - **PulseX** as the swap (ProveX for fiat); not a DEX buffet  
 
 - **Docs as you ship** (one guide per Gate), not a docs rewrite  
-- **togosh / AI:** same TODO, same rules — parallelize *different* TODO rows, not the same feature twice  
+- **Parallel AI:** same TODO, same rules — parallelize *different* TODO rows, not the same feature twice  
 
 ---
 
