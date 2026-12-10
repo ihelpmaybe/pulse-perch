@@ -44,20 +44,32 @@ export async function fetchTokenUsdHints(
       pairs?: {
         chainId?: string;
         baseToken?: { address?: string };
+        quoteToken?: { address?: string };
         priceUsd?: string;
+        priceNative?: string;
         liquidity?: { usd?: number };
       }[];
     };
     const best = new Map<string, { usd: number; liq: number }>();
+    const want = new Set(need.map((a) => a.toLowerCase()));
     for (const p of body.pairs ?? []) {
       if (p.chainId !== "pulsechain") continue;
-      const addr = (p.baseToken?.address || "").toLowerCase();
-      if (!addr) continue;
-      const usd = Number(p.priceUsd);
-      if (!Number.isFinite(usd)) continue;
+      const base = (p.baseToken?.address || "").toLowerCase();
+      const quote = (p.quoteToken?.address || "").toLowerCase();
+      const raw = Number(p.priceUsd);
+      if (!Number.isFinite(raw) || raw <= 0) continue;
       const liq = p.liquidity?.usd ?? 0;
-      const prev = best.get(addr);
-      if (!prev || liq > prev.liq) best.set(addr, { usd, liq });
+      const native = Number(p.priceNative);
+      // DexScreener priceUsd is always the *base* token.
+      const sides: { addr: string; usd: number }[] = [];
+      if (base && want.has(base)) sides.push({ addr: base, usd: raw });
+      if (quote && want.has(quote) && Number.isFinite(native) && native > 0) {
+        sides.push({ addr: quote, usd: raw / native });
+      }
+      for (const s of sides) {
+        const prev = best.get(s.addr);
+        if (!prev || liq > prev.liq) best.set(s.addr, { usd: s.usd, liq });
+      }
     }
     for (const a of need) {
       const b = best.get(a.toLowerCase());
