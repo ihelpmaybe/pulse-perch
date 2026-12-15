@@ -18,7 +18,13 @@ jobs:
       # ignore-scripts: Connect→Stellar postinstall uses `yarn || true` (Windows cmd break);
       # Linux is fine with scripts, but we keep one path + fetch esbuild binary.
       - run: npm ci --ignore-scripts
-      - run: node node_modules/esbuild/install.js
+      # Vite 8 / rolldown may not ship esbuild; only postinstall when present.
+      - run: |
+          if [ -f node_modules/esbuild/install.js ]; then
+            node node_modules/esbuild/install.js
+          else
+            echo "esbuild install.js not present — skipping (rolldown/vite 8)"
+          fi
       - run: npm run smoke
       - name: Note device smoke
         run: |
