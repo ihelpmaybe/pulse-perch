@@ -25,7 +25,13 @@ jobs:
           node-version: "20"
           cache: npm
       - run: npm ci --ignore-scripts
-      - run: node node_modules/esbuild/install.js
+      # Vite 8 / rolldown may not ship esbuild; only postinstall when present.
+      - run: |
+          if [ -f node_modules/esbuild/install.js ]; then
+            node node_modules/esbuild/install.js
+          else
+            echo "esbuild install.js not present — skipping (rolldown/vite 8)"
+          fi
       - name: Build for GitHub Pages (showcase — no Connect)
         env:
           BASE_PATH: /pulse-perch/
