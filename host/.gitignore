@@ -1,0 +1,4 @@
+Open-LLM-VTuber/
+.env
+*.log
+.DS_Store

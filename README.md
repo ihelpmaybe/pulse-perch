@@ -62,10 +62,11 @@ Open **http://127.0.0.1:5174/** · Lab default = **Pulse testnet 943**. Guides: 
 
 | Path | Role |
 |------|------|
+| [host/](./host/) | Local brain/Live2D host helper (folded from `perch-host`) |
 | [docs/guides/](./docs/guides/) | End-user guides (folded in) |
 | [docs/sync/](./docs/sync/) | Sync / pack specs (folded in) |
 | [docs/SUITE-GAP-MAP.md](./docs/SUITE-GAP-MAP.md) | Suite gap study notes |
-| [pulse-trezor-firmware](https://github.com/ihelpmaybe/pulse-perch-firmware) | GPL firmware research (separate) |
+| [pulse-trezor-firmware](https://github.com/ihelpmaybe/pulse-trezor-firmware) | GPL firmware research (separate) |
 | [Tip-wallet](https://github.com/ihelpmaybe/Tip-wallet) | Soft Android (separate lane) |
 
 ---

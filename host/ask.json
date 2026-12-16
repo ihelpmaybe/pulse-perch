@@ -1,0 +1,1 @@
+{"model":"llama-3.2-3b-instruct","max_tokens":80,"messages":[{"role":"system","content":"You are the Pulse Perch mascot. Answer in one sentence."},{"role":"user","content":"What is Pulse Perch?"}]}
