@@ -28,12 +28,12 @@
     "@reown/walletkit": "1.7.0",
     "@trezor/connect-web": "10.0.1",
     "@valve-tech/gas-oracle": "0.24.1",
-    "@walletconnect/core": "2.26.1",
-    "@walletconnect/utils": "2.26.1",
+    "@walletconnect/core": "2.26.2",
+    "@walletconnect/utils": "2.26.2",
     "qrcode": "1.5.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "viem": "2.58.13"
+    "viem": "2.58.14"
   },
   "devDependencies": {
     "@types/qrcode": "1.5.6",
